@@ -27,7 +27,7 @@ Version is updated to `X.Y.Z` in `package.json` at repo root. *(this could chang
 
 A single commit is created including the above change and titled `Bump to version X.Y.Z`.
 
-The commit is tagged `vX.Y.Z`.
+The commit is tagged `vX.Y.Z` by using `git tag vX.Y.Z` no body is required.
 
 The above commit and tag are pushed on `main`.
 
