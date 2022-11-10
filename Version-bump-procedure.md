@@ -6,9 +6,7 @@ iSCSC website versions follows the [Semantic Versioning](https://semver.org/) fo
 ### Automatic version bump
 
 **TO BE IMPLEMENTED**
-> looking at 
-https://bumpr.readthedocs.io/en/0.2.0/workflow.html or
-https://github.com/theogravity/version-bump
+> waiting for [#27](https://github.com/iScsc/iscsc.fr/pull/27) to be merge!
 
 ### Manual version bump
 
