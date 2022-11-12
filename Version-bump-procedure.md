@@ -14,10 +14,12 @@ After the last PR being merged, every other **merging** is **blocked**.
 
 A version is chosen according to [Semantic Versioning](https://semver.org/).
 
-Version is updated to `X.Y.Z` in `package.json` at repo root. *(this could change)*
+Version is updated to `X.Y.Z` in `package.json` at repo root as well as `./frontend/package.json` and `./backend/package.json`.
 ```json
 {
+...
     "version" : "X.Y.Z"
+...
 }
 ```
 
