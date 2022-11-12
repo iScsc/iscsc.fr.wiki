@@ -30,7 +30,7 @@ A single commit is created including the above changes and titled `Bump to versi
 
 The commit is tagged `vX.Y.Z` by using `git tag vX.Y.Z` no body is required.
 
-The above commit and tag are pushed on `origin` and a PR is creatad.
+The above commit and tag are pushed on `origin` and a PR is created.
 
 The PR is review, approved and merged.
 
