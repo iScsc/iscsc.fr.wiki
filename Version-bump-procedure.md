@@ -14,6 +14,9 @@ After the last PR being merged, every other **merging** is **blocked**.
 
 A version is chosen according to [Semantic Versioning](https://semver.org/).
 
+From `main` a `X.Y.Z-version-bump` branch is created and switched on.  
+*local repo copy must be up-to-date.*
+
 Version is updated to `X.Y.Z` in `package.json` at repo root as well as `./frontend/package.json` and `./backend/package.json`.
 ```json
 {
@@ -23,13 +26,13 @@ Version is updated to `X.Y.Z` in `package.json` at repo root as well as `./front
 }
 ```
 
-*local repo copy must be up-to-date.*
-
 A single commit is created including the above change and titled `Bump to version X.Y.Z`.
 
 The commit is tagged `vX.Y.Z` by using `git tag vX.Y.Z` no body is required.
 
-The above commit and tag are pushed on `main`.
+The above commit and tag are pushed on `origin` and a PR is creatad.
+
+The PR is review, approved and merged.
 
 Development process can continue...
 
