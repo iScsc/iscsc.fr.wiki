@@ -2,16 +2,27 @@
 iSCSC website versions follows the [Semantic Versioning](https://semver.org/) format.
 
 ## Version Bump procedure
+> versionned to [#27](https://github.com/iScsc/iscsc.fr/pull/27) merging
 
 ### Automatic version bump
+After the last PR being merged, every other **merging** is **blocked**.  
+A version is chosen according to [Semantic Versioning](https://semver.org/).
 
-**TO BE IMPLEMENTED**
-> waiting for [#27](https://github.com/iScsc/iscsc.fr/pull/27) to be merge!
+**At repo's root**, run 
+```shell
+./bump.sh vX.Y.Z
+```
+The script will check your dependencies, check the supplied version semantic, checkout at `origin/main` and create a branch.  
+It will then bump `./frontend` and `./backend` versions and commit, and finally bump the root version, commit, tag and **try** to push it to `git@github.com:iScsc/iscsc.fr.git`, you may be prompt for you're ssh key passphrase.  
+:warning: If the push fails you'll have to push yourself, but the script will echo the needed command.
+
+Once you've pushed, go to the [iScsc/iscsc.fr GitHub](https://github.com/iScsc/iscsc.fr/pulls) and create the PR, named `Bump to version X.Y.Z`.
+
+The PR is review, approved and merged.  
+Development process can continue...
 
 ### Manual version bump
-
-After the last PR being merged, every other **merging** is **blocked**.
-
+After the last PR being merged, every other **merging** is **blocked**.  
 A version is chosen according to [Semantic Versioning](https://semver.org/).
 
 From `main` a `X.Y.Z-version-bump` branch is created and switched on.  
@@ -32,8 +43,7 @@ The commit is tagged `vX.Y.Z` by using `git tag vX.Y.Z` no body is required.
 
 The above commit and tag are pushed on `origin` and a PR is created.
 
-The PR is review, approved and merged.
-
+The PR is review, approved and merged.  
 Development process can continue...
 
 ## Documentation about versioning, version bump, bumpers
