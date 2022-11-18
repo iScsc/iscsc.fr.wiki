@@ -1,8 +1,9 @@
 ## Introduction
 The `.env` file contains sensitive information such as Database passwords or so, it can't then just be pushed to the repo.  
 Instead we developed a little script that encrypt it, using `gpg` keys, and create an archive that can be shared with other developers.  
+Finally, each developer can download the archive and decrypt its `.env` with its private key.  
 
-## How to use it
+## Encrypt `.env`
 > we assume that you have already cloned the repo and that you are at the repo's root
 
 > Note: a `--help` option is planned, see [#37](https://github.com/iScsc/iscsc.fr/issues/37)
@@ -36,3 +37,17 @@ It will search the users' public key in your keyring, encrypt the `.env` with an
 #### Share the archive
 You can now share the archive `keys-<software version>.tar` with the developers by your preferred channel, but a good practice remains to always share it privately (Discord or Slack channel, email,...), avoid pushing it to the repo even if it's encrypted!
 
+## Decrypt `.env`
+> we assume that you have already downloaded the archive...
+
+You can just extract the encrypted files from the archive with
+```
+tar xvf keys-<software version>.tar
+```
+And decrypt **your** `.env` with
+```
+gpg --decrypt --armor .env.<your user id>.asc > .env
+```
+Just move your `.env` at the repo's root and everything is good!
+
+> Do not forget to delete other `.env.<user id>.asc` and the archive once you've finished
