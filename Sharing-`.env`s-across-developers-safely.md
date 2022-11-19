@@ -1,5 +1,5 @@
 ## Introduction
-The `.env` file contains sensitive information such as Database passwords or so, it can't then just be pushed to the repo.  
+The `.env` files contains sensitive information such as Database passwords or so, it can't then just be pushed to the repo.  
 Instead we developed a little script that encrypt it, using `gpg` keys, and create an archive that can be shared with other developers.  
 Finally, each developer can download the archive and decrypt its `.env` with its private key.  
 
@@ -15,7 +15,7 @@ If that's not the case, or you don't even have `gpg` or know what it is, conside
 > Note: a `--check-keyring` option is planned, see [#37](https://github.com/iScsc/iscsc.fr/issues/37)
 
 #### List users
-The script can read from a file containing a list of the user ids you want to share the `.env` with, consider creating it following this example:
+The script can read from a file containing a list of the user ids you want to share the `.env`s with, consider creating it following this example:
 ```txt
 user1
 user_name
@@ -23,16 +23,16 @@ another user
 ```
 These user ids must match the one that `gpg --list-keys` prints.  
 :warning: multi-words user ids **must** be specified in the file, they won't work as command line options :warning:   
-:no_entry_sign:  You **must not** rely on a `user.txt` that someone else gave you!! the `.env` contains sensible information, take great care who you share it with :exclamation: :warning: 
+:no_entry_sign:  You **must not** rely on a `user.txt` that someone else gave you!! the `.env`s contains sensible information, take great care who you share it with :exclamation: :warning: 
 
 #### Encrypt `.env` and create the archive
 Now that the previous steps are fulfilled, you can run:
 ```shell
-USER_FILE=users.txt ./scripts/gpg-share.sh .env "another_single_word_user_id"
+USER_FILE=users.txt ./scripts/gpg-share.sh .env.<mode> "another_single_word_user_id"
 ```
-> Note that the `USER_FILE` env var is **optionnal** but recommended, a more user friendly `-U` option is planned, see  [#37](https://github.com/iScsc/iscsc.fr/issues/37)
+> Note that the `USER_FILE` environment var is **optional** but recommended, a more user friendly `-U` option is planned, see  [#37](https://github.com/iScsc/iscsc.fr/issues/37)
 
-It will search the users' public key in your keyring, encrypt the `.env` with and write it to a temporary folder, and finally create a `keys-<software version>.tar` at repo's root.
+It will search the users' public key in your keyring, encrypt the `.env`s with and write it to a temporary folder, and finally create a `keys-<software version>.tar` at repo's root.
 
 #### Share the archive
 You can now share the archive `keys-<software version>.tar` with the developers by your preferred channel, but a good practice remains to always share it privately (Discord or Slack channel, email,...), avoid pushing it to the repo even if it's encrypted!
@@ -44,10 +44,10 @@ You can just extract the encrypted files from the archive with
 ```
 tar xvf keys-<software version>.tar
 ```
-And decrypt **your** `.env` with
+And decrypt **your** `.env.<mode>` with
 ```
-gpg --decrypt --armor .env.<your user id>.asc > .env
+gpg --decrypt --armor .env.<mode>.<your user id>.asc > .env
 ```
-Just move your `.env` at the repo's root and everything is good!
+Just move your `.env.<mode>` at the repo's root and everything is good!
 
-> Do not forget to delete other `.env.<user id>.asc` and the archive once you've finished
+> Do not forget to delete other `.env.<mode>.<user id>.asc` and the archive once you've finished
