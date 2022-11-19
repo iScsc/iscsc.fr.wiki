@@ -1,5 +1,5 @@
 ## Introduction
-The `.env` files contains sensitive information such as Database passwords or so, it can't then just be pushed to the repo.  
+The `.env` files contains sensitive information such as Database passwords or so, they can't then just be pushed to the repo.  
 Instead we developed a little script that encrypt it, using `gpg` keys, and create an archive that can be shared with other developers.  
 Finally, each developer can download the archive and decrypt its `.env` with its private key.  
 
