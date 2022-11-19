@@ -1,28 +1,28 @@
-## Versioning
+## The versioning method
 iSCSC website versions follows the [Semantic Versioning](https://semver.org/) format.
 
-## Version Bump procedure
+## The *Version Bump* procedure
 > versionned to [#27](https://github.com/iScsc/iscsc.fr/pull/27) merging
-
-### Automatic version bump
-After the last PR being merged, every other **merging** is **blocked**.  
+ ### Automatic version bump
+After the last PR was merged, every other **opened PR** is **blocked**.  
 A version is chosen according to [Semantic Versioning](https://semver.org/).
 
-**At repo's root**, run 
+**At the root of the repo**, run 
 ```shell
 ./bump.sh vX.Y.Z
 ```
 The script will check your dependencies, check the supplied version semantic, checkout at `origin/main` and create a branch.  
-It will then bump `./frontend` and `./backend` versions and commit, and finally bump the root version, commit, tag and **try** to push it to `git@github.com:iScsc/iscsc.fr.git`, you may be prompt for you're ssh key passphrase.  
-:warning: If the push fails you'll have to push yourself, but the script will echo the needed command.
+It will then bump `./frontend` and `./backend` versions and commit, and finally bump the root version, commit, tag and **try** to push it to `git@github.com:iScsc/iscsc.fr.git`, you may be prompted for you're `ssh` key passphrase.  
+:warning: you need to have cloned the repo with the `ssh` protocol to use `ssh` to push: you can check that `git remote -v` gives you `git@github.com:iScsc/iscsc.fr.git`
+:warning: If the push fails you'll have to push yourself, but the script will echo the required command.
 
 Once you've pushed, go to the [iScsc/iscsc.fr GitHub](https://github.com/iScsc/iscsc.fr/pulls) and create the PR, named `Bump to version X.Y.Z`.
 
-The PR is review, approved and merged.  
+The PR is then reviewed, approved and merged.  
 Development process can continue...
 
 ### Manual version bump
-After the last PR being merged, every other **merging** is **blocked**.  
+As for the automatic version bump, after the last PR was merged, every other **opened PR** is **blocked**.  
 A version is chosen according to [Semantic Versioning](https://semver.org/).
 
 From `main` a `X.Y.Z-version-bump` branch is created and switched on.  
@@ -43,7 +43,7 @@ The commit is tagged `vX.Y.Z` by using `git tag vX.Y.Z` no body is required.
 
 The above commit and tag are pushed on `origin` and a PR is created.
 
-The PR is review, approved and merged.  
+The PR is then reviewed, approved and merged.  
 Development process can continue...
 
 ## Documentation about versioning, version bump, bumpers
@@ -51,4 +51,4 @@ Development process can continue...
  - [Semantic Versioning](https://semver.org/)
  - Tips for changelog [scripts](https://eridem.net/version-bumping-changelog-script-tips-for-your-ci-cd-pipelines)
  - A successful git branching model, [bump procedure example](https://nvie.com/posts/a-successful-git-branching-model/#creating-a-release-branch)
- - EdgeX DevOps manual bump [example](https://edgexfoundry.github.io/edgex-global-pipelines/html/tutorials/manual-bump/) : [video](https://asciinema.org/a/362534)
+ - EdgeX DevOps manual bump [example](https://edgexfoundry.github.io/edgex-global-pipelines/html/tutorials/manual-bump/): [video](https://asciinema.org/a/362534)
