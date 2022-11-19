@@ -13,7 +13,7 @@ A version is chosen according to [Semantic Versioning](https://semver.org/).
 ```
 The script will check your dependencies, check the supplied version semantic, checkout at `origin/main` and create a branch.  
 It will then bump `./frontend` and `./backend` versions and commit, and finally bump the root version, commit, tag and **try** to push it to `git@github.com:iScsc/iscsc.fr.git`, you may be prompted for you're `ssh` key passphrase.  
-:warning: you need to have cloned the repo with the `ssh` protocol to use `ssh` to push: you can check that `git remote -v` gives you `git@github.com:iScsc/iscsc.fr.git`
+:warning: you need to have cloned the repo with the `ssh` protocol to use `ssh` to push: you can check that `git remote -v` gives you `git@github.com:iScsc/iscsc.fr.git`  
 :warning: If the push fails you'll have to push yourself, but the script will echo the required command.
 
 Once you've pushed, go to the [iScsc/iscsc.fr GitHub](https://github.com/iScsc/iscsc.fr/pulls) and create the PR, named `Bump to version X.Y.Z`.
