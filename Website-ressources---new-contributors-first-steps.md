@@ -8,6 +8,8 @@ Par exemple les frameworks de Web, le réseau, la sécurité, Docker et les cont
 ```
 
 ## Ressources
+> for new contributors check [`good first issue` issues](https://github.com/iScsc/iscsc.fr/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
+
 GitHub Flow:
  - https://docs.github.com/en/get-started/quickstart/github-flow#introduction
 
