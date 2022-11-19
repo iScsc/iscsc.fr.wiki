@@ -16,7 +16,7 @@ GitHub Flow:
 
 `MERN` Stack:
  - Openclassroom course (**FR**): https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb
- - NodeJS intro by Fireship: 
+ - NodeJS intro by Fireship: https://www.youtube.com/watch?v=ENrzD9HAZK4
 
 ## Policies (without any sort of order)
  - for bugs and new features, open an Issue before a PR, to discuss the feature interest, limits and integration to the project
