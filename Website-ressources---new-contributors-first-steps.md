@@ -1,4 +1,4 @@
-# Work In Progress
+This page is a *Work In Progress*.
 
 ## Why contributing? 
 **TO TRANSLATE/IMPROVE**
