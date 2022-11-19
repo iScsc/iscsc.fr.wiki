@@ -1,7 +1,7 @@
 # Work In Progress
 
 ## Why contributing? 
-**TO TRANSLATE**
+**TO TRANSLATE/IMPROVE**
 ```
 Le site du club c'est vrmt un projet qui a du sens/est important pour le club et qui permet de prendre de l'experience dans des domaines qu'on ne connait pas et découvrir de nouvelles technos c'est cool pour la culture G ! 
 Par exemple les frameworks de Web, le réseau, la sécurité, Docker et les containers, Linux, les pipelines de dev et le DevOps ou même simplement git et GitHub et vous pouvez piocher la dedans ce qui vous plaît 😍 
