@@ -27,8 +27,9 @@ These user ids must match the one that `gpg --list-keys` prints.
 #### Encrypt `.env.<mode>` and create the archive
 Now that the previous steps are fulfilled, you can run:
 ```shell
-USER_FILE=users.txt ./scripts/gpg-share.sh .env.<mode> "another_single_word_user_id"
+USER_FILE=users.txt ./scripts/gpg-share.sh .env.<mode>
 ```
+> be carefull, the `USER_FILE` environment variable, once set, will override the arguments given to `gpg-share.sh`!! thus, the above line is equivalent to `USER_FILE=users.txt ./scripts/gpg-share.sh .env.<mode> foo bar baz amtoine Tullot`
 
 > Note that the `USER_FILE` environment variable is **optional** but recommended, a more user friendly `-U` option is planned, see  [#37](https://github.com/iScsc/iscsc.fr/issues/37)
 
