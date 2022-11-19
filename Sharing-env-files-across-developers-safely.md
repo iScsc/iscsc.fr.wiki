@@ -32,7 +32,7 @@ USER_FILE=users.txt ./scripts/gpg-share.sh .env.<mode> "another_single_word_user
 ```
 > Note that the `USER_FILE` environment var is **optional** but recommended, a more user friendly `-U` option is planned, see  [#37](https://github.com/iScsc/iscsc.fr/issues/37)
 
-It will search the users' public key in your keyring, encrypt the `.env.<mode> with and write it to a temporary folder, and finally create a `keys-<software version>.tar` at repo's root.
+It will search the users' public key in your keyring, encrypt the `.env.<mode>` with and write it to a temporary folder, and finally create a `keys-<software version>.tar` at repo's root.
 
 #### Share the archive
 You can now share the archive `keys-<software version>.tar` with the developers by your preferred channel, but a good practice remains to always share it privately (Discord or Slack channel, email,...), avoid pushing it to the repo even if it's encrypted!
