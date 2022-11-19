@@ -1,7 +1,7 @@
 ## Introduction
 The `.env.*` files contains sensitive information such as Database passwords or so, they can't then just be pushed to the repo.  
 Instead we developed a little script that encrypt it, using `gpg` keys, and create an archive that can be shared with other developers.  
-Finally, each developer can download the archive and decrypt its `.env` with its private key.  
+Finally, each developer can download the archive and decrypt its env file with its private key.  
 
 ## Encrypt `.env.<mode>`
 > we assume that you have already cloned the repo and that you are at the repo's root
