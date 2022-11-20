@@ -1,6 +1,6 @@
 Welcome to the iscsc.fr wiki!
 
-#### New contributors homepage: [Website ressources - new-contributors first steps](https://github.com/iScsc/iscsc.fr/wiki/First-steps-and-resources)
+#### New contributors homepage: [First steps and resources](https://github.com/iScsc/iscsc.fr/wiki/First-steps-and-resources)
 
  - [Version bump procedure](https://github.com/iScsc/iscsc.fr/wiki/Version-bump-procedure)
    - [Automatic version bump](https://github.com/iScsc/iscsc.fr/wiki/Version-bump-procedure#automatic-version-bump)
