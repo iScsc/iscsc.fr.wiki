@@ -2,7 +2,7 @@
 iSCSC website versions follows the [Semantic Versioning](https://semver.org/) format.
 
 ## The *Version Bump* procedure
-> versionned to [#27](https://github.com/iScsc/iscsc.fr/pull/27) merging
+> this page is up-to-date with [#27](https://github.com/iScsc/iscsc.fr/pull/27) and [`1087a26`](https://github.com/iScsc/iscsc.fr/commit/1087a26ffe116ebf71eb429d90f771e08697abc3)
  ### Automatic version bump
 After the last PR was merged, every other **opened PR** is **blocked**.  
 A version is chosen according to [Semantic Versioning](https://semver.org/).
