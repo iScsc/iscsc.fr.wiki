@@ -19,9 +19,9 @@ GitHub Flow:
 
 the web stack used for the website: `MERN`:
  - NodeJS [intro by Fireship](https://youtu.be/ENrzD9HAZK4)
- - the [Openclassroom course](https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb) (**FR**)
- - the [Openclassroom course](https://openclassrooms.com/fr/courses/5614116-go-full-stack-with-node-js-express-and-mongodb) (**EN**)
- - A full `MERN` stack [course](https://www.youtube.com/watch?v=7CqJlxBYj-M)
+ - the [Openclassroom course](https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb) (**FR**) *(LONG)*
+ - the [Openclassroom course](https://openclassrooms.com/fr/courses/5614116-go-full-stack-with-node-js-express-and-mongodb) (**EN**) *(LONG)*
+ - A full `MERN` stack [course](https://www.youtube.com/watch?v=7CqJlxBYj-M) *(LONG)*
 
 ## Policies (without any sort of order)
  - for bugs and new features, open an Issue in the [issue tracker](https://github.com/iScsc/iscsc.fr/issues/new) before a PR, to discuss the feature's interest, limits and integration to the project
