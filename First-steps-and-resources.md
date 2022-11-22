@@ -11,7 +11,7 @@ And you can of course choose what you'd like to work on!!
 ## Resources
 > for new contributors check [issues labelled with *good first issue*](https://github.com/iScsc/iscsc.fr/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
 
-GitHub Flow:
+GitHub Workflow:
  - the [official tutorial](https://docs.github.com/en/get-started/quickstart/github-flow#introduction)
 
 `git`:
