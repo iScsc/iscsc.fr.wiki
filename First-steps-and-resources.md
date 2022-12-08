@@ -28,5 +28,7 @@ the web stack used for the website: `MERN`:
  - new issues and PR must be labelled with `needs-triage`, a maintainer will assign the right labels and other metadata
  - new issues must be assigned the 'iScsc website' [project](https://github.com/orgs/iScsc/projects/1) in `Backlog`
  - an Issue goes to `Todo` **once it is assigned to a developer**, developer should not exceed 2-3 Issues/PR at a time: see in the [project](https://github.com/orgs/iScsc/projects/1)
+ - an Issue goes to `In Progress` **once its assignee has opened a PR**
  - `enhancement` label is reserved to **new** features
  - `Severity: *` labels are reserved to Issues that address directly the source code
+ - every Issue should have a `Priority: *` label, **default to `Unknown`**
