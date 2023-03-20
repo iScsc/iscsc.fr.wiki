@@ -2,28 +2,34 @@
 iSCSC website versions follows the [Semantic Versioning](https://semver.org/) format.
 
 ## The *Version Bump* procedure
-> this page is up-to-date with [#27](https://github.com/iScsc/iscsc.fr/pull/27) and [`1087a26`](https://github.com/iScsc/iscsc.fr/commit/1087a26ffe116ebf71eb429d90f771e08697abc3)
+> this page is up-to-date with [#71](https://github.com/iScsc/iscsc.fr/pull/71) and [`5da6c41`](https://github.com/iScsc/iscsc.fr/commit/5da6c41300b710c25c6479f383404737c9be1cf2)
  ### Automatic version bump
-After the last PR was merged, every other **opened PR** is **blocked**.  
-A version is chosen according to [Semantic Versioning](https://semver.org/).
+After the last PR merged, a version is chosen according to [Semantic Versioning](https://semver.org/).  
+*NOTE: other relatively small PRs don't need to be blocked*
 
-**At the root of the repo**, run 
+**At the root of the repo**, run *(depending on the bump you want in `--patch`, `--minor` and `--major`)*
 ```shell
-./bump.sh vX.Y.Z
+./scripts/bump.sh --patch|--minor|--major
 ```
-The script will check your dependencies, check the supplied version semantic, checkout at `origin/main` and create a branch.  
-It will then bump `./frontend` and `./backend` versions and commit, and finally bump the root version, commit, tag and **try** to push it to `git@github.com:iScsc/iscsc.fr.git`, you may be prompted for you're `ssh` key passphrase.  
-:warning: you need to have cloned the repo with the `ssh` protocol to use `ssh` to push: you can check that `git remote -v` gives you `git@github.com:iScsc/iscsc.fr.git`  
+*NOTE: run `./scripts/bump.sh -h` to see full help* 
+
+The script will check your dependencies, check the consistency of the git tag and site version, checkout at `origin/main` and create a branch.  
+It will then bump `./frontend` and `./backend` versions, bump the root version, commit and **try** to push it to the an `iScsc/iscsc.fr` remote, you may be prompted for you're `ssh` key passphrase.
+
+:warning: you must have the `iScsc/iscsc.fr` remote in your git remotes, the script should detect automatically it, please fill in an issue in case of problems  
 :warning: If the push fails you'll have to push yourself, but the script will echo the required command.
 
 Once you've pushed, go to the [iScsc/iscsc.fr GitHub](https://github.com/iScsc/iscsc.fr/pulls) and create the PR, named `Bump to version X.Y.Z`.
 
-The PR is then reviewed, approved and merged.  
+The PR is then reviewed, approved and merged.
+
+On the `iScsc/iscsc.fr` GitHub [releases](https://github.com/iScsc/iscsc.fr/releases) page click `Draft a new release`.  
+**Tag and title** it `vX.Y.Z`, it should enable the `Generate release notes`, click it and `Publish` release.  
 Development process can continue...
 
 ### Manual version bump
-As for the automatic version bump, after the last PR was merged, every other **opened PR** is **blocked**.  
-A version is chosen according to [Semantic Versioning](https://semver.org/).
+As for the automatic version bump, after the last PR merged, a version is chosen according to [Semantic Versioning](https://semver.org/).  
+*NOTE: other relatively small PRs don't need to be blocked*
 
 From `main` a `X.Y.Z-version-bump` branch is created and switched on.  
 *local repo copy must be up-to-date.*
@@ -39,11 +45,12 @@ Version is updated to `X.Y.Z` in `package.json` at repo root as well as `./front
 
 A single commit is created including the above changes and titled `Bump to version X.Y.Z`.
 
-The commit is tagged `vX.Y.Z` by using `git tag vX.Y.Z` no body is required.
+The above commit is pushed on `origin` and a PR is created.
 
-The above commit and tag are pushed on `origin` and a PR is created.
+The PR is then reviewed, approved and merged.
 
-The PR is then reviewed, approved and merged.  
+On the `iScsc/iscsc.fr` GitHub [releases](https://github.com/iScsc/iscsc.fr/releases) page click `Draft a new release`.  
+**Tag and title** it `vX.Y.Z`, it should enable the `Generate release notes`, click it and `Publish` release.  
 Development process can continue...
 
 ## Documentation about versioning, version bump, bumpers
